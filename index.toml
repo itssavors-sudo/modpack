@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "defaultconfigs/voltaic.txt"
+hash = "60aa9a23dd700bfd08ba180362eef7a4950a5ee6a5d2cc2d60bc9215bea2d367"
+
+[[files]]
 file = "mods/ad-astra-giselle-addon.pw.toml"
 hash = "f5afca8214cba0b1adc1738a4de820f698c5339d888e0bbeb9ac67d3e3ec46fb"
 metafile = true

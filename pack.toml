@@ -1,12 +1,12 @@
 name = "Critical Mass"
 author = "joekc"
-version = "1.0.1"
+version = "1.0.2"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "e5e9b56cc1abfd0d415f37047c7efedd258c79f93fc6433d0307ca0879e1f22d"
+hash = "9259eaf33c0aec7f7025e3ea9be99fc36947c54d68626dd7efff6485e89d4813"
 
 [versions]
 forge = "47.4.28"
