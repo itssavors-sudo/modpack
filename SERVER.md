@@ -9,7 +9,7 @@ The server needs **Forge 1.20.1-47.4.28** and **Java 17**.
 Run this in the server's main folder, the one with `mods/` and `server.properties`, **before** starting the server:
 
 ```
-java -jar packwiz-installer-bootstrap.jar -g -s server PACK-LINK-HERE
+java -jar packwiz-installer-bootstrap.jar -g -s server https://raw.githubusercontent.com/itssavors-sudo/modpack/main/pack.toml
 ```
 
 - `-g` runs without a window (servers have no screen).
@@ -22,7 +22,7 @@ Put `packwiz-installer-bootstrap.jar` in the server folder and make a `start.bat
 
 ```bat
 @echo off
-java -jar packwiz-installer-bootstrap.jar -g -s server PACK-LINK-HERE
+java -jar packwiz-installer-bootstrap.jar -g -s server https://raw.githubusercontent.com/itssavors-sudo/modpack/main/pack.toml
 call run.bat
 ```
 
@@ -33,7 +33,7 @@ Start the server with `start.bat` from now on. It updates mods, then starts Forg
 **If the panel lets you change the startup command** (many do, under "Startup" or "Startup parameters"): put the sync command in front of the normal start, joined with `&&`. For example:
 
 ```
-java -jar packwiz-installer-bootstrap.jar -g -s server PACK-LINK-HERE && java @user_jvm_args.txt @libraries/net/minecraftforge/forge/1.20.1-47.4.28/unix_args.txt nogui
+java -jar packwiz-installer-bootstrap.jar -g -s server https://raw.githubusercontent.com/itssavors-sudo/modpack/main/pack.toml && java @user_jvm_args.txt @libraries/net/minecraftforge/forge/1.20.1-47.4.28/unix_args.txt nogui
 ```
 
 Upload `packwiz-installer-bootstrap.jar` to the server's main folder first. If you're unsure, the host's support can set up a "pre-start command" for you.

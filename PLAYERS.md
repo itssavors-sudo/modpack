@@ -19,9 +19,9 @@ Download it from https://prismlauncher.org and sign in with your Microsoft or Mi
 
 1. Download `packwiz-installer-bootstrap.jar`. The pack owner can send it to you, or get it from https://github.com/packwiz/packwiz-installer-bootstrap/releases
 2. Right-click the new instance → **Folder**. Open the **`minecraft`** folder (it may be called `.minecraft`) and put `packwiz-installer-bootstrap.jar` inside it.
-3. Right-click the instance → **Edit** → **Settings** → **Custom commands**. Tick **Custom commands**, and in **Pre-launch command** paste the line below, using the pack link you were given:
+3. Right-click the instance → **Edit** → **Settings** → **Custom commands**. Tick **Custom commands**, and in **Pre-launch command** paste the line below, (this is the pack's link):
    ```
-   "$INST_JAVA" -jar packwiz-installer-bootstrap.jar PACK-LINK-HERE
+   "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/itssavors-sudo/modpack/main/pack.toml
    ```
 4. While you're in **Settings**, open **Java** and set **Maximum memory** to **8192 MB** (8 GB). This pack is big.
 

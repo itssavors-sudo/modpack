@@ -15,7 +15,7 @@ This folder is the whole modpack as a list: one small `.toml` file per mod that 
    - **Publish repository**, untick "Keep this code private", and publish.
 3. Your pack link is:
    ```
-   https://raw.githubusercontent.com/<your-username>/modpack/main/pack.toml
+   https://raw.githubusercontent.com/itssavors-sudo/modpack/main/pack.toml
    ```
    Open it in a browser. If you see the text of `pack.toml`, it works. Send this link to your players and put it in the server's start command.
 
