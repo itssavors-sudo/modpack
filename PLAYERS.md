@@ -16,6 +16,7 @@ Minecraft 1.20.1 needs Java 17, and the auto-updater needs Prism to know where i
 2. Click **Download** next to the Java path. In some versions it's under **Java Management → Download Java**.
 3. Choose **Java 17**, either "Mojang Java (17)" or "Eclipse Temurin 17", and wait for it to finish.
 4. Make sure that Java 17 is now selected as the **Java path**. Click **Auto-detect** if it isn't, pick the 17 entry, then close Settings.
+5. After you create the instance (step 3), check it too: right-click it → **Edit** → **Settings** → **Java**. If **Java installation** is ticked there, it must also point to Java 17 (click **Auto-detect** and pick the 17 entry). A ticked box with an empty path causes the "Access is denied" error.
 
 ## 3. Create the instance
 
