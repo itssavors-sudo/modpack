@@ -11,14 +11,14 @@ Download it from https://prismlauncher.org, install it, and sign in with your Mi
 1. Click **Add Instance**, then **Import** in the left sidebar.
 2. Paste this link into the box and click **OK**:
    ```
-   https://raw.githubusercontent.com/itssavors-sudo/modpack/main/Voltz-Tekkit-Prism.zip
+   https://raw.githubusercontent.com/itssavors-sudo/modpack/main/Critical-Mass-Prism.zip
    ```
 
-A **Voltz Tekkit** instance appears. Forge, 8 GB of memory and the auto-updater are already set up in it.
+A **Critical Mass** instance appears. Forge, 8 GB of memory and the auto-updater are already set up in it.
 
 ## 3. Play
 
-Select **Voltz Tekkit** and click **Launch**.
+Select **Critical Mass** and click **Launch**.
 
 The first launch takes a few minutes: Prism downloads Java 17, then a small window downloads all 134 mods. After that, launches are quick and only download what changed.
 

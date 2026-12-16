@@ -1,10 +1,10 @@
-# Voltz x Tekkit x FTB x ATM: packwiz pack
+# Critical Mass: packwiz pack
 
 **Minecraft 1.20.1 · Forge 47.4.28 · 134 mods** (131 on both sides, 3 client-only)
 
 This folder is the whole modpack as a list: one small `.toml` file per mod that says where to download it, plus its checksum. You put this folder online once, on GitHub. After that, every player's game and the server sync to it automatically each time they start, adding new mods and removing ones you dropped.
 
-- Players: see [PLAYERS.md](PLAYERS.md). They install Prism Launcher and import `Voltz-Tekkit-Prism.zip` from this repo by its link. It comes with Forge, memory and the auto-updater already set.
+- Players: see [PLAYERS.md](PLAYERS.md). They install Prism Launcher and import `Critical-Mass-Prism.zip` from this repo by its link. It comes with Forge, memory and the auto-updater already set.
 - Server: see [SERVER.md](SERVER.md).
 
 ## One-time setup: put it on GitHub
@@ -34,7 +34,7 @@ This folder is the whole modpack as a list: one small `.toml` file per mod that 
 
 ## Things to know
 
-- **`Voltz-Tekkit-Prism.zip`** is the ready-made Prism instance players import. It holds no mods, only settings and the updater, so you never need to rebuild it when mods change. Rebuild it only if the Forge or Minecraft version changes.
+- **`Critical-Mass-Prism.zip`** is the ready-made Prism instance players import. It holds no mods, only settings and the updater, so you never need to rebuild it when mods change. Rebuild it only if the Forge or Minecraft version changes.
 
 - **GeckoLib is pinned to 4.8.4** (`pin = true` in its file). 4.8.5 and later crash Superb Warfare. Don't update it until Superb Warfare is updated.
 - **Client-only mods** (`side = "client"`): Embeddium, Mouse Tweaks and Fusion. The server skips them automatically.
