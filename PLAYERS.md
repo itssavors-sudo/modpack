@@ -8,14 +8,23 @@ You need **Prism Launcher**, which is free. The CurseForge app can't do automati
 
 Download it from https://prismlauncher.org and sign in with your Microsoft or Minecraft account.
 
-## 2. Create the instance
+## 2. Set up Java 17
+
+Minecraft 1.20.1 needs Java 17, and the auto-updater needs Prism to know where it is. **Do this step even if Prism says it downloads Java automatically.** Automatic download happens too late for the updater.
+
+1. Click **Settings** in Prism's top toolbar, then go to **Java**.
+2. Click **Download** next to the Java path. In some versions it's under **Java Management → Download Java**.
+3. Choose **Java 17**, either "Mojang Java (17)" or "Eclipse Temurin 17", and wait for it to finish.
+4. Make sure that Java 17 is now selected as the **Java path**. Click **Auto-detect** if it isn't, pick the 17 entry, then close Settings.
+
+## 3. Create the instance
 
 1. Click **Add Instance**.
-2. Pick **1.20.1** under Vanilla.
-3. At the bottom, under **Mod loader**, choose **Forge** → **47.4.28**.
+2. Click **Custom** in the left sidebar (not a modpack source), then pick **1.20.1** in the version list.
+3. At the bottom, under **Mod loader**, choose **Forge** → **47.4.28**. If it isn't listed, untick the filter to show all versions.
 4. Name it (for example "Voltz Tekkit") and click **OK**.
 
-## 3. Add the auto-updater
+## 4. Add the auto-updater
 
 1. Download `packwiz-installer-bootstrap.jar`. The pack owner can send it to you, or get it from https://github.com/packwiz/packwiz-installer-bootstrap/releases
 2. Right-click the new instance → **Folder**. Open the **`minecraft`** folder (it may be called `.minecraft`) and put `packwiz-installer-bootstrap.jar` inside it.
@@ -25,13 +34,15 @@ Download it from https://prismlauncher.org and sign in with your Microsoft or Mi
    ```
 4. While you're in **Settings**, open **Java** and set **Maximum memory** to **8192 MB** (8 GB). This pack is big.
 
-## 4. Play
+## 5. Play
 
 Click **Launch**. The first time, a small window downloads all 134 mods, which takes a few minutes. Every launch after that only takes a second or two, unless the pack changed.
 
 If a window lists a mod you need to **download manually**: click its link, download that file, and put it where the window says. Then launch again.
 
 ## Problems
+
+- **"Process failed to start: Access is denied"** in the log: Prism has no Java 17 set. Do step 2, then launch again.
 
 - **"Mismatched mod list" when joining the server:** close the game and launch again so it updates.
 - **Crash on startup:** send the pack owner the newest file from the instance's `minecraft/crash-reports` folder.
