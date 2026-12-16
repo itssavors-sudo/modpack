@@ -4,7 +4,7 @@
 
 This folder is the whole modpack as a list: one small `.toml` file per mod that says where to download it, plus its checksum. You put this folder online once, on GitHub. After that, every player's game and the server sync to it automatically each time they start, adding new mods and removing ones you dropped.
 
-- Players: see [PLAYERS.md](PLAYERS.md).
+- Players: see [PLAYERS.md](PLAYERS.md). They install Prism Launcher and import `Voltz-Tekkit-Prism.zip` from this repo by its link. It comes with Forge, memory and the auto-updater already set.
 - Server: see [SERVER.md](SERVER.md).
 
 ## One-time setup: put it on GitHub
@@ -33,6 +33,8 @@ This folder is the whole modpack as a list: one small `.toml` file per mod that 
 **Back up the server world before removing mods.** Removing a mod deletes its blocks and items from the world.
 
 ## Things to know
+
+- **`Voltz-Tekkit-Prism.zip`** is the ready-made Prism instance players import. It holds no mods, only settings and the updater, so you never need to rebuild it when mods change. Rebuild it only if the Forge or Minecraft version changes.
 
 - **GeckoLib is pinned to 4.8.4** (`pin = true` in its file). 4.8.5 and later crash Superb Warfare. Don't update it until Superb Warfare is updated.
 - **Client-only mods** (`side = "client"`): Embeddium, Mouse Tweaks and Fusion. The server skips them automatically.
