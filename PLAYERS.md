@@ -11,7 +11,7 @@ Download it from https://prismlauncher.org, install it, and sign in with your Mi
 1. Click **Add Instance**, then **Import** in the left sidebar.
 2. Paste this link into the box and click **OK**:
    ```
-   https://github.com/itssavors-sudo/modpack/raw/main/Voltz-Tekkit-Prism.zip
+   https://raw.githubusercontent.com/itssavors-sudo/modpack/main/Voltz-Tekkit-Prism.zip
    ```
 
 A **Voltz Tekkit** instance appears. Forge, 8 GB of memory and the auto-updater are already set up in it.
