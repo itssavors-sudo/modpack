@@ -1,0 +1,13 @@
+name = "Electrodynamics"
+filename = "Electrodynamics-1.20.1-1.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xmhmr70o/versions/QUN7FYd7/Electrodynamics-1.20.1-1.1.1.jar"
+hash-format = "sha1"
+hash = "e3e23ae732c74c476ba91e83a72fb727abb4acf5"
+
+[update]
+[update.modrinth]
+mod-id = "xmhmr70o"
+version = "QUN7FYd7"

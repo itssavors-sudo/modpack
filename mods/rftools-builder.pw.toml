@@ -1,0 +1,13 @@
+name = "RFTools Builder"
+filename = "rftoolsbuilder-1.20-6.0.14.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/e0IclJLr/versions/lewah3ec/rftoolsbuilder-1.20-6.0.14.jar"
+hash-format = "sha1"
+hash = "9545f3c9f4f2ca1aa81b9d9b09562a89e1999cac"
+
+[update]
+[update.modrinth]
+mod-id = "e0IclJLr"
+version = "lewah3ec"

@@ -1,0 +1,13 @@
+name = "TC Wireless Redstone"
+filename = "TC-Redstone-1.20.1-3.2.5.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rMlghquR/versions/vbvA2lnV/TC-Redstone-1.20.1-3.2.5.2.jar"
+hash-format = "sha1"
+hash = "2ed50ff24e07fb60006a123aea4503fba670ba8f"
+
+[update]
+[update.modrinth]
+mod-id = "rMlghquR"
+version = "vbvA2lnV"

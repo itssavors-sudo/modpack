@@ -1,0 +1,13 @@
+name = "Blastcraft"
+filename = "Blastcraft-1.20.1-0.8.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/qzSqkQKb/versions/YK74moRY/Blastcraft-1.20.1-0.8.0.jar"
+hash-format = "sha1"
+hash = "850b7a1759933e7073f71cc8c3f96c3a4a4be2aa"
+
+[update]
+[update.modrinth]
+mod-id = "qzSqkQKb"
+version = "YK74moRY"

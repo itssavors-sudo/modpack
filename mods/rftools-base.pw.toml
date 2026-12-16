@@ -1,0 +1,13 @@
+name = "RFTools Base"
+filename = "rftoolsbase-1.20-5.0.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/hIO8IsD8/versions/jgyGunNz/rftoolsbase-1.20-5.0.9.jar"
+hash-format = "sha1"
+hash = "3fe28addee60516a3b7385e04537bf6d4df7a0bb"
+
+[update]
+[update.modrinth]
+mod-id = "hIO8IsD8"
+version = "jgyGunNz"

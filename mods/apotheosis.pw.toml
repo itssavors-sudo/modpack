@@ -1,0 +1,13 @@
+name = "Apotheosis"
+filename = "Apotheosis-1.20.1-7.4.8.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/rqFWfVlz/versions/tT3CLYvK/Apotheosis-1.20.1-7.4.8.jar"
+hash-format = "sha1"
+hash = "e508c4724a24f0c80836818fcdd3df6424b1fc40"
+
+[update]
+[update.modrinth]
+mod-id = "rqFWfVlz"
+version = "tT3CLYvK"

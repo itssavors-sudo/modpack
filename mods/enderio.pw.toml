@@ -1,0 +1,13 @@
+name = "Ender IO"
+filename = "EnderIO-1.20.1-6.2.18-beta-all.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/49ZofO4f/versions/nJnmg29v/EnderIO-1.20.1-6.2.18-beta-all.jar"
+hash-format = "sha1"
+hash = "33587f98f2d96507de0e9d2f57f5ab35328ace7d"
+
+[update]
+[update.modrinth]
+mod-id = "49ZofO4f"
+version = "nJnmg29v"

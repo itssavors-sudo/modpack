@@ -1,0 +1,13 @@
+name = "Eureka! Ships! for Valkyrien Skies (Forge/Fabric)"
+filename = "eureka-1201-1.6.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/EO8aSHxh/versions/J1B6BA08/eureka-1201-1.6.4.jar"
+hash-format = "sha1"
+hash = "dfcc1df058fbf8535f5e34ebf5f01810db60addc"
+
+[update]
+[update.modrinth]
+mod-id = "EO8aSHxh"
+version = "J1B6BA08"

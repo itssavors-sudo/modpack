@@ -1,0 +1,13 @@
+name = "XNet"
+filename = "xnet-1.20-6.1.10.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/iu1jkWqa/versions/B77y0qoQ/xnet-1.20-6.1.10.jar"
+hash-format = "sha1"
+hash = "e3a87db9198ce4100bd071e2a2a8c8059c058fa1"
+
+[update]
+[update.modrinth]
+mod-id = "iu1jkWqa"
+version = "B77y0qoQ"

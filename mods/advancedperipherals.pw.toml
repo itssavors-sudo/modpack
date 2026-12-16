@@ -1,0 +1,13 @@
+name = "Advanced Peripherals"
+filename = "AdvancedPeripherals-1.20.1-0.7.48r.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/SOw6jD6x/versions/mIP0ApJY/AdvancedPeripherals-1.20.1-0.7.48r.jar"
+hash-format = "sha1"
+hash = "c93aa2998b54775dc4859f00530d04965b5c5dd1"
+
+[update]
+[update.modrinth]
+mod-id = "SOw6jD6x"
+version = "mIP0ApJY"

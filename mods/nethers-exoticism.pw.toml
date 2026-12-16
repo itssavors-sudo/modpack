@@ -1,0 +1,13 @@
+name = "Nether Exotics"
+filename = "nether-s-exoticism-1.20.1-1.2.9.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/3e4LaIlU/versions/C9hh7bJO/nether-s-exoticism-1.20.1-1.2.9.jar"
+hash-format = "sha1"
+hash = "55a80bce0d0e82091ead63eddad66c84197f1198"
+
+[update]
+[update.modrinth]
+mod-id = "3e4LaIlU"
+version = "C9hh7bJO"

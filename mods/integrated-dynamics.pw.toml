@@ -1,0 +1,13 @@
+name = "Integrated Dynamics"
+filename = "IntegratedDynamics-1.20.1-1.31.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yYzdQHJI/versions/mr4VKfPw/IntegratedDynamics-1.20.1-1.31.5.jar"
+hash-format = "sha1"
+hash = "70a7cf7a46546d751d4dacbfe3a7660e96cafdcb"
+
+[update]
+[update.modrinth]
+mod-id = "yYzdQHJI"
+version = "mr4VKfPw"

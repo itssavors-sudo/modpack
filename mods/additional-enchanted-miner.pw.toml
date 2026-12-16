@@ -1,0 +1,13 @@
+name = "Quarry Plus (Additional Enchanted Miner)"
+filename = "AdditionalEnchantedMiner-1.20.1-1201.1.136.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jhxX1zVW/versions/cQSJraHw/AdditionalEnchantedMiner-1.20.1-1201.1.136.jar"
+hash-format = "sha1"
+hash = "4a37aab161d61aa8cd34d6058357b1e93c8d77ce"
+
+[update]
+[update.modrinth]
+mod-id = "jhxX1zVW"
+version = "cQSJraHw"

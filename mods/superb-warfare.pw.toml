@@ -1,0 +1,13 @@
+name = "Superb Warfare"
+filename = "superbwarfare-0.8.9.2-mc1.20.1-65d985a64-all.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Cd3DYqzn/versions/81Iyv9ao/superbwarfare-0.8.9.2-mc1.20.1-65d985a64-all.jar"
+hash-format = "sha1"
+hash = "9e77ea098c2eb752894cd945f37cc7c57bafe766"
+
+[update]
+[update.modrinth]
+mod-id = "Cd3DYqzn"
+version = "81Iyv9ao"

@@ -1,0 +1,13 @@
+name = "Cyclops Core"
+filename = "CyclopsCore-1.20.1-1.22.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Z9DM0LJ4/versions/YapwTrss/CyclopsCore-1.20.1-1.22.5.jar"
+hash-format = "sha1"
+hash = "6ad0b16e64c647bb858e75350fa76ea3043d04c9"
+
+[update]
+[update.modrinth]
+mod-id = "Z9DM0LJ4"
+version = "YapwTrss"

@@ -1,0 +1,13 @@
+name = "Modular Force Field System"
+filename = "mffs-5.1.29-all.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Ir9eTVLd/versions/BJEAZiJb/mffs-5.1.29-all.jar"
+hash-format = "sha1"
+hash = "cbf8e1814ad96bd2dca18957efecc86cd39b4fd8"
+
+[update]
+[update.modrinth]
+mod-id = "Ir9eTVLd"
+version = "BJEAZiJb"
